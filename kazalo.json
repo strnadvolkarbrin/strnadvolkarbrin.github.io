@@ -1,0 +1,476 @@
+{
+ "authors": {
+  "Corey Haines": "https://github.com/coreyhaines31/marketingskills",
+  "mbfinotti": "https://github.com/mbfinotti/sales-skills",
+  "HeyGen": "https://github.com/heygen-com/hyperframes",
+  "Matt Pocock": "https://github.com/mattpocock/skills",
+  "Vercel Labs": "https://github.com/vercel-labs/skills",
+  "Next Level Builder": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "Wondel.ai": "https://github.com/wondelai/skills"
+ },
+ "sections": [
+  {
+   "id": "projekti",
+   "title": "Projekti",
+   "kind": "projects",
+   "cls": "sec nev proj",
+   "note": "kar sem naredil s Claudom",
+   "cats": [
+    {
+     "name": "Učenje",
+     "hue": 50,
+     "items": [
+      {
+       "name": "CPP trener",
+       "desc": "Vaja za teorijo vožnje: vprašanja, znaki in križišča",
+       "tech": "HTML · JS",
+       "date": "2026-12"
+      }
+     ]
+    },
+    {
+     "name": "Naprave",
+     "hue": 250,
+     "items": [
+      {
+       "name": "AETHER TV",
+       "desc": "Začetni zaslon za Android TV na Mi Boxu",
+       "tech": "Android · HTML",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "name": "Delo",
+     "hue": 315,
+     "items": [
+      {
+       "name": "Klicni pomočnik",
+       "desc": "Skripta in zapiski za telefonske klice",
+       "tech": "Python · JS",
+       "date": "2026-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agenti",
+   "title": "Agenti",
+   "kind": "agents",
+   "cls": "sec band agt",
+   "note": "podagenti, vgrajeni v Claude Code, ki jih pokliče za posamezno nalogo",
+   "cats": [
+    {
+     "name": "Splošno",
+     "hue": 150,
+     "items": [
+      {
+       "name": "general-purpose",
+       "desc": "Splošni agent za raziskovanje, iskanje po kodi in večkoračne naloge.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "claude",
+       "desc": "Privzeti agent za vse, kar ne ustreza bolj specifičnemu.",
+       "by": "Anthropic"
+      }
+     ]
+    },
+    {
+     "name": "Iskanje in načrt",
+     "hue": 195,
+     "items": [
+      {
+       "name": "Explore",
+       "desc": "Hitro iskanje po veliko datotekah, ko je potreben samo zaključek.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "Plan",
+       "desc": "Arhitekt: pripravi načrt izvedbe, ključne datoteke in kompromise.",
+       "by": "Anthropic"
+      }
+     ]
+    },
+    {
+     "name": "Pomoč pri Claude Code",
+     "hue": 275,
+     "items": [
+      {
+       "name": "claude-code-guide",
+       "desc": "Odgovarja na vprašanja o Claude Code, Agent SDK in Claude API.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "statusline-setup",
+       "desc": "Nastavi statusno vrstico v Claude Code.",
+       "by": "Anthropic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skilli",
+   "title": "Skilli",
+   "kind": "skills",
+   "cls": "sec band skl",
+   "note": "navodila za vrsto nalog, ki se naložijo po potrebi · datum: dodano oziroma zadnja sinhronizacija",
+   "cats": [
+    {
+     "name": "Moji skilli",
+     "hue": 30,
+     "items": [
+      {
+       "name": "kampanja",
+       "desc": "Za podjetje, ki išče delavca, pripravi oglas, prijavni obrazec in pripravo na klic.",
+       "by": "Brin",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "demo-site",
+       "desc": "Osebni demo spletne strani za en salon: raziskava, ponudba, naročanje in barve.",
+       "by": "Brin",
+       "date": "2026-11-19"
+      }
+     ]
+    },
+    {
+     "name": "Prodaja in klici",
+     "hue": 345,
+     "items": [
+      {
+       "name": "cold-call-opener",
+       "desc": "Prvih 30 sekund hladnega klica: uvod za izbrano osebo, z različicami za preizkus.",
+       "by": "mbfinotti",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "sales-objection-handling",
+       "desc": "Kaj ugovor v resnici pomeni in kaj nanj odgovoriti, ali kdaj posel opustiti.",
+       "by": "mbfinotti",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "sales-enablement",
+       "desc": "Prodajno gradivo: predstavitev, enostranski povzetek, ponudba in odgovori na ugovore.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "offers",
+       "desc": "Izboljša samo ponudbo: vrednost, jamstvo, dodatki in pošteni razlogi za odločitev.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "mom-test",
+       "desc": "Vprašanja za pogovor s kupci, ki ločijo pravo zanimanje od vljudnosti.",
+       "by": "Wondel.ai",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Marketing",
+     "hue": 60,
+     "items": [
+      {
+       "name": "ads",
+       "desc": "Plačljivi oglasi na Googlu, Meti in LinkedInu: kanal, proračun, kaj ustaviti.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "ad-creative",
+       "desc": "Naslovi in besedila oglasov v več različicah ter ideje, ko oglas izgubi moč.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "copywriting",
+       "desc": "Besedila za spletne strani: naslovi, ponudba, cenik in pozivi.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "cro",
+       "desc": "Več povpraševanj s strani ali obrazca: kaj spremeniti najprej.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "product-marketing",
+       "desc": "Dokument o ponudbi, kupcih in tonu, ki ga berejo ostali marketinški skilli.",
+       "by": "Corey Haines",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Video",
+     "hue": 300,
+     "items": [
+      {
+       "name": "hyperframes",
+       "desc": "Video iz HTML-ja: predstavitve, razlage, napisi in navpični posnetki.",
+       "by": "HeyGen",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "hyperframes-cli",
+       "desc": "Ukazi za HyperFrames: nov projekt, preverjanje, predogled in izvoz.",
+       "by": "HeyGen",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "hyperframes-registry",
+       "desc": "Okoli 450 pripravljenih prehodov, naslovov, napisov in grafov za video.",
+       "by": "HeyGen",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "media-use",
+       "desc": "Glasba, zvoki, slike, ikone in glas za video, tudi z brezplačnimi orodji.",
+       "by": "HeyGen",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "style-sampling",
+       "desc": "Nova epizoda v preizkušenem slogu videa na izbrano temo.",
+       "by": "HeyGen",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Oblikovanje",
+     "hue": 195,
+     "items": [
+      {
+       "name": "frontend-design",
+       "desc": "Smernice za izviren videz spletnih strani, ki ne deluje kot predloga.",
+       "by": "Anthropic",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "ui-ux-pro-max",
+       "desc": "Baza slogov, barv, pisav in pravil za uporabniške vmesnike.",
+       "by": "Next Level Builder",
+       "date": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Odločanje in orodja",
+     "hue": 150,
+     "items": [
+      {
+       "name": "grill-me",
+       "desc": "Neusmiljeno izprašuje o načrtu, dokler ni jasen.",
+       "by": "Matt Pocock",
+       "date": "2026-11-10"
+      },
+      {
+       "name": "grilling",
+       "desc": "Preizkusi načrt ali idejo z vprašanji, vejo za vejo.",
+       "by": "Matt Pocock",
+       "date": "2026-11-10"
+      },
+      {
+       "name": "find-skills",
+       "desc": "Poišče skill za nalogo in pove, kako ga preveriti in namestiti.",
+       "by": "Vercel Labs",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "prompt-writer",
+       "desc": "Iz grobe ideje sestavi dober prompt, natančen glede na pomembnost.",
+       "by": "ni zabeleženo",
+       "date": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Dokumenti",
+     "hue": 220,
+     "items": [
+      {
+       "name": "docs",
+       "desc": "Urejevalni dokumenti v Claude Docs, ki jih ljudje delijo in komentirajo.",
+       "by": "Anthropic",
+       "date": "2026-10-30"
+      },
+      {
+       "name": "docx",
+       "desc": "Ustvarjanje, branje in urejanje Word dokumentov.",
+       "by": "Anthropic",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "pdf",
+       "desc": "Vse s PDF: branje, združevanje, deljenje, obrazci in OCR.",
+       "by": "Anthropic",
+       "date": "2026-12-02"
+      },
+      {
+       "name": "pptx",
+       "desc": "Ustvarjanje, branje in urejanje PowerPoint predstavitev.",
+       "by": "Anthropic",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "xlsx",
+       "desc": "Preglednice: čiščenje, formule, grafi in pretvorbe formatov.",
+       "by": "Anthropic",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "google-workspace",
+       "desc": "Ustvarjanje in urejanje Google Docs, Sheets in Slides v Drivu.",
+       "by": "Anthropic",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "name": "Claude račun",
+     "hue": 120,
+     "items": [
+      {
+       "name": "deep-research",
+       "desc": "Raziskava iz več virov, povzeta v obsežno poročilo.",
+       "by": "Anthropic",
+       "date": "2026-10-30"
+      },
+      {
+       "name": "built-in-browser",
+       "desc": "Delo v brskalniku, vgrajenem v namizno aplikacijo Claude.",
+       "by": "Anthropic",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "chrome-browser",
+       "desc": "Delo v mojem Chromu prek razširitve Claude in Chrome.",
+       "by": "Anthropic",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "computer-use",
+       "desc": "Upravljanje namiznih aplikacij s kliki in posnetki zaslona.",
+       "by": "Anthropic",
+       "date": "2026-12-02"
+      },
+      {
+       "name": "android-widget-builder",
+       "desc": "Gradniki za domači zaslon v aplikaciji Claude na Androidu.",
+       "by": "Anthropic",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "iphone-widget-builder",
+       "desc": "Gradniki za domači zaslon v aplikaciji Claude na iPhonu.",
+       "by": "Anthropic",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "import-memory",
+       "desc": "Uvoz spomina iz drugega AI asistenta v Claudov spomin.",
+       "by": "Anthropic",
+       "date": "2026-11-24"
+      },
+      {
+       "name": "morning",
+       "desc": "Jutranji pregled kot HTML stran ali ponavljajoče se opravilo.",
+       "by": "Anthropic",
+       "date": "2026-10-30"
+      },
+      {
+       "name": "skill-creator",
+       "desc": "Ustvarjanje, izboljšava in merjenje skillov.",
+       "by": "Anthropic",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "name": "Vgrajeni v Claude Code",
+     "hue": 275,
+     "items": [
+      {
+       "name": "dataviz",
+       "desc": "Pravila za grafe in vizualizacije podatkov v kateremkoli mediju.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "code-review",
+       "desc": "Pregled sprememb na napake, z nastavljivo temeljitostjo.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "simplify",
+       "desc": "Pregled spremenjene kode za poenostavitve in ponovno rabo.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "security-review",
+       "desc": "Varnostni pregled sprememb na trenutni veji.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "init",
+       "desc": "Ustvari datoteko CLAUDE.md z dokumentacijo projekta.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "run",
+       "desc": "Zažene aplikacijo projekta, da se sprememba vidi v delovanju.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "loop",
+       "desc": "Ponavlja ukaz v intervalu ali v lastnem ritmu.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "schedule",
+       "desc": "Časovno načrtovani agenti v oblaku: ustvarjanje in upravljanje.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "claude-api",
+       "desc": "Referenca za Claude API in Anthropic SDK: modeli, cene, orodja.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "claude-in-chrome",
+       "desc": "Klikanje, obrazci in posnetki zaslona v brskalniku Chrome.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "plugin-authoring",
+       "desc": "Izdelava dodatkov, ki spremenijo vmesnik ali vedenje Clauda.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "update-config",
+       "desc": "Nastavitve Claude Code: dovoljenja, hooki in spremenljivke.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "keybindings-help",
+       "desc": "Prilagoditev bližnjic na tipkovnici v Claude Code.",
+       "by": "Anthropic"
+      },
+      {
+       "name": "fewer-permission-prompts",
+       "desc": "Iz zgodovine sestavi seznam dovoljenj, da je manj vprašanj za potrditev.",
+       "by": "Anthropic"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
