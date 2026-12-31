@@ -17,30 +17,6 @@
    "note": "kar sem naredil s Claudom",
    "cats": [
     {
-     "name": "Učenje",
-     "hue": 50,
-     "items": [
-      {
-       "name": "CPP trener",
-       "desc": "Vaja za teorijo vožnje: vprašanja, znaki in križišča",
-       "tech": "HTML · JS",
-       "date": "2026-12"
-      }
-     ]
-    },
-    {
-     "name": "Naprave",
-     "hue": 250,
-     "items": [
-      {
-       "name": "AETHER TV",
-       "desc": "Začetni zaslon za Android TV na Mi Boxu",
-       "tech": "Android · HTML",
-       "date": "2026-11"
-      }
-     ]
-    },
-    {
      "name": "Delo",
      "hue": 315,
      "items": [
